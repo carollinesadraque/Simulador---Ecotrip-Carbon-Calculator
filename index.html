@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <title>EcoTrip Carbon Calculator</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>🌱 EcoTrip</h1>
+
+        <p>Calcule o impacto ambiental da sua viagem</p>
+
+        <input
+            type="number"
+            id="distancia"
+            placeholder="Digite a distância em km">
+
+        <input
+            type="number"
+            id="velocidade"
+            placeholder="Digite a velocidade média">
+
+        <select id="transporte">
+
+            <option value="carro">
+                Carro
+            </option>
+
+            <option value="onibus">
+                Ônibus
+            </option>
+
+            <option value="aviao">
+                Avião
+            </option>
+
+            <option value="bicicleta">
+                Bicicleta
+            </option>
+
+        </select>
+
+        <button onclick="calcularImpacto()">
+            Calcular Impacto
+        </button>
+
+        <div id="resultado"></div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
